@@ -1,0 +1,77 @@
+# V5 recipe. Paths and the feature schema are independent of these settings.
+runtime:
+  batch_size: 4000
+  torch_threads: 5
+  tree_threads: 10
+  catboost_train_threads: -1
+  neural_batch_size: 192
+
+popularity:
+  popularity_days: 7
+  favorite_weight: 4
+  message_weight: 12
+
+graph:
+  days: 7
+  gap_minutes: 60
+  session_cap: 32
+  half_life_days: 3
+  smoothing: 10
+  message_boost: 8
+  partitions: 8
+
+retrieval:
+  prefix: 200
+  candidates: 300
+  search_limit: 500
+  reserve: 20
+  als:
+    factors: 32
+    regularization: 0.1
+    iterations: 8
+    seed: 42
+  user_cf:
+    neighbors: 100
+    alternate_neighbors: 200
+    decay: 3
+    favorite: 2
+    message: 3
+    ridge: 3
+
+item2vec:
+  epochs: 4
+  window: 5
+  negatives: 4
+  learning_rate: 0.045
+  seed: 42
+
+ensemble:
+  binary: 0.25
+  lambdarank: 0.25
+  transformer: 0.50
+  catboost_share: 0.50
+
+training:
+  seed: 42
+  sampling:
+    keep_top: 15
+    keep_als: 10
+    negative_stride: 10
+  catboost:
+    - {depth: 5, learning_rate: 0.12, l2_leaf_reg: 2, iterations: 700}
+    - {depth: 7, learning_rate: 0.075, l2_leaf_reg: 5, iterations: 500}
+    - {depth: 8, learning_rate: 0.06, l2_leaf_reg: 8, iterations: 500}
+  lightgbm:
+    binary_rounds: 500
+    ranking_rounds: 350
+    num_leaves: 31
+    learning_rate: 0.045
+    min_data_in_leaf: 200
+    lambda_l2: 5
+    feature_fraction: 0.85
+  transformer:
+    seeds: [42, 17, 91]
+    epochs: 10
+    learning_rate: 0.002
+    weight_decay: 0.01
+    gradient_clip: 1.0

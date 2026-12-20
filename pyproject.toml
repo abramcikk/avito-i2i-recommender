@@ -1,0 +1,33 @@
+[project]
+name = "avito-recsys"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "polars==2.2.0",
+    "pyarrow",
+    "catboost",
+    "numpy",
+    "pyyaml",
+    "numba>=0.63",
+    "implicit==0.7.3",
+    "threadpoolctl>=3.8.0",
+    "scipy>=1.18.1",
+    "lightgbm>=4.7.0",
+    "pydantic>=2.10,<3",
+]
+
+[project.scripts]
+avito-i2i = "avito_recsys.cli:main"
+
+[dependency-groups]
+dev = ["pytest","ruff"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.15"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

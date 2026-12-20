@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.csv -text -diff
+models/** -text -diff
+*.cbm binary
+*.pt binary

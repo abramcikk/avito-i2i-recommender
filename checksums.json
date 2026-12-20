@@ -1,0 +1,12 @@
+{
+  "models/hard5.cbm": "efdc897e2bec90efc444900cfd093f697a3628327bd5a02fed1477e1871e7d1b",
+  "models/hard7.cbm": "4c32ee05d46960f3128586ea5b08e285571ff5e53fb4ee82fb8e5c5da7991d2b",
+  "models/hard8.cbm": "fb25d703b1f8773cda91bda29eaf176f8504ee82afe85324e6770138719f9f16",
+  "models/binary_seq.txt": "12b4b829dde7ab2b0619c3a5aa2526fc124607b5943dbd61b7ac01cafe38a86a",
+  "models/rank_seq.txt": "4a7873d4afca7cbbd4b87766f621dd1415c666813934c7384a79809146b80ab3",
+  "models/attention.pt": "8f14ff7ce5f7e49a89da5ccb391a92591d967ad37f98b10bfda2bada79343a6f",
+  "models/attention17.pt": "ea708f2d941e0a23cbf4d31444086fe10304f929babc84b8144f817207ea77c8",
+  "models/attention91.pt": "957303fb54bf37032b6018c8dc365717189d1ee892329b155c4ebd22122a5668",
+  "answer.csv": "255b2efe0f441313a20d245e6498e7cdbc9a597e349538b29b44a41f7a051312",
+  "answer_extra.csv": "8a142befb1d56d9beac06f84a072827651238326573e036a291a0fb4fa753e3a"
+}

@@ -1,0 +1,29 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.14.0'
+      - name: Install locked dependencies
+        run: uv sync --locked
+      - name: Lint
+        run: .venv/Scripts/ruff check src tests
+      - name: Check formatting
+        run: .venv/Scripts/ruff format --check src tests
+      - name: Install CPU build of PyTorch
+        run: uv pip install --python .venv/Scripts/python.exe --target .torch-cpu --index https://download.pytorch.org/whl/cpu torch==2.8.0+cpu
+      - name: Check release integrity and run tests
+        shell: pwsh
+        run: |
+          $env:PYTHONPATH = (Resolve-Path .torch-cpu).Path
+          .venv/Scripts/python -m pytest -q

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Изменение NDCG@10 относительно V5</title><desc id="desc">Точки — разница средних, отрезки — 95%-е интервалы парного бутстрэпа по покупателям.</desc>
+<rect width="1000" height="620" rx="14" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#17283c">
+<text x="28" y="38" font-size="24" font-weight="bold">Изменение NDCG@10 относительно V5</text>
+<text x="28" y="67" font-size="16" >Левее нуля — снижение качества. Отрезки показывают 95%-е интервалы.</text>
+<text x="745" y="38" font-size="17" fill="#1459ad">●  −48 ч</text>
+<text x="857" y="38" font-size="17" fill="#b74513">●  −24 ч</text>
+<rect x="14" y="102" width="972" height="65" fill="#f3f6fa"/>
+<rect x="14" y="232" width="972" height="65" fill="#f3f6fa"/>
+<rect x="14" y="362" width="972" height="65" fill="#f3f6fa"/>
+<rect x="14" y="492" width="972" height="65" fill="#f3f6fa"/>
+<path d="M300 94 L300 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="300" y="583" font-size="14" text-anchor="middle">-0,004</text>
+<path d="M383.3333333333333 94 L383.3333333333333 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="383.3333333333333" y="583" font-size="14" text-anchor="middle">-0,003</text>
+<path d="M466.66666666666663 94 L466.66666666666663 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="466.66666666666663" y="583" font-size="14" text-anchor="middle">-0,002</text>
+<path d="M550 94 L550 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="550" y="583" font-size="14" text-anchor="middle">-0,001</text>
+<path d="M633.3333333333333 94 L633.3333333333333 557" stroke="#65738a" stroke-width="2"/>
+<text x="633.3333333333333" y="583" font-size="14" text-anchor="middle">0,000</text>
+<path d="M716.6666666666667 94 L716.6666666666667 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="716.6666666666667" y="583" font-size="14" text-anchor="middle">0,001</text>
+<path d="M800 94 L800 557" stroke="#d8dee8" stroke-width="1"/>
+<text x="800" y="583" font-size="14" text-anchor="middle">0,002</text>
+<text x="28" y="141" font-size="16" >Без Transformer</text>
+<path d="M402.40899033239805 124 L575.1661068092251 124" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M402.40899033239805 120 L402.40899033239805 128" stroke="#1459ad" stroke-width="2"/>
+<path d="M575.1661068092251 120 L575.1661068092251 128" stroke="#1459ad" stroke-width="2"/>
+<circle cx="489.5123539218332" cy="124" r="5" fill="#1459ad"/>
+<text x="956" y="129" font-size="16" text-anchor="end" fill="#1459ad">-0,00173</text>
+<path d="M339.90179332746897 146 L513.9597476701805 146" stroke="#b74513" stroke-width="2.4"/>
+<path d="M339.90179332746897 142 L339.90179332746897 150" stroke="#b74513" stroke-width="2"/>
+<path d="M513.9597476701805 142 L513.9597476701805 150" stroke="#b74513" stroke-width="2"/>
+<circle cx="427.6634543904729" cy="146" r="5" fill="#b74513"/>
+<text x="956" y="151" font-size="16" text-anchor="end" fill="#b74513">-0,00247</text>
+<text x="28" y="206" font-size="16" >Без бинарного блока</text>
+<path d="M519.8613520553473 189 L651.4480618927541 189" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M519.8613520553473 185 L519.8613520553473 193" stroke="#1459ad" stroke-width="2"/>
+<path d="M651.4480618927541 185 L651.4480618927541 193" stroke="#1459ad" stroke-width="2"/>
+<circle cx="587.1965502278937" cy="189" r="5" fill="#1459ad"/>
+<text x="956" y="194" font-size="16" text-anchor="end" fill="#1459ad">-0,00055</text>
+<path d="M554.7235968912247 211 L685.5976745530231 211" stroke="#b74513" stroke-width="2.4"/>
+<path d="M554.7235968912247 207 L554.7235968912247 215" stroke="#b74513" stroke-width="2"/>
+<path d="M685.5976745530231 207 L685.5976745530231 215" stroke="#b74513" stroke-width="2"/>
+<circle cx="621.4686777014365" cy="211" r="5" fill="#b74513"/>
+<text x="956" y="216" font-size="16" text-anchor="end" fill="#b74513">-0,00014</text>
+<text x="28" y="271" font-size="16" >Без LambdaRank</text>
+<path d="M555.9165105257914 254 L682.3196505233186 254" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M555.9165105257914 250 L555.9165105257914 258" stroke="#1459ad" stroke-width="2"/>
+<path d="M682.3196505233186 250 L682.3196505233186 258" stroke="#1459ad" stroke-width="2"/>
+<circle cx="619.4067169082132" cy="254" r="5" fill="#1459ad"/>
+<text x="956" y="259" font-size="16" text-anchor="end" fill="#1459ad">-0,00017</text>
+<path d="M560.952413275807 276 L687.1380962436574 276" stroke="#b74513" stroke-width="2.4"/>
+<path d="M560.952413275807 272 L560.952413275807 280" stroke="#b74513" stroke-width="2"/>
+<path d="M687.1380962436574 272 L687.1380962436574 280" stroke="#b74513" stroke-width="2"/>
+<circle cx="623.1438985399121" cy="276" r="5" fill="#b74513"/>
+<text x="956" y="281" font-size="16" text-anchor="end" fill="#b74513">-0,00012</text>
+<text x="28" y="336" font-size="16" >Без CatBoost</text>
+<path d="M618.3418208494197 319 L720.6732375929303 319" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M618.3418208494197 315 L618.3418208494197 323" stroke="#1459ad" stroke-width="2"/>
+<path d="M720.6732375929303 315 L720.6732375929303 323" stroke="#1459ad" stroke-width="2"/>
+<circle cx="669.8791728180458" cy="319" r="5" fill="#1459ad"/>
+<text x="956" y="324" font-size="16" text-anchor="end" fill="#1459ad">+0,00044</text>
+<path d="M599.6278500765989 341 L694.7698511336714 341" stroke="#b74513" stroke-width="2.4"/>
+<path d="M599.6278500765989 337 L599.6278500765989 345" stroke="#b74513" stroke-width="2"/>
+<path d="M694.7698511336714 337 L694.7698511336714 345" stroke="#b74513" stroke-width="2"/>
+<circle cx="646.7949971137004" cy="341" r="5" fill="#b74513"/>
+<text x="956" y="346" font-size="16" text-anchor="end" fill="#b74513">+0,00016</text>
+<text x="28" y="401" font-size="16" >Без LightGBM Binary</text>
+<path d="M510.65025332281107 384 L619.838916330769 384" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M510.65025332281107 380 L510.65025332281107 388" stroke="#1459ad" stroke-width="2"/>
+<path d="M619.838916330769 380 L619.838916330769 388" stroke="#1459ad" stroke-width="2"/>
+<circle cx="564.4533045781653" cy="384" r="5" fill="#1459ad"/>
+<text x="956" y="389" font-size="16" text-anchor="end" fill="#1459ad">-0,00083</text>
+<path d="M566.8576004537036 406 L672.2939058082347 406" stroke="#b74513" stroke-width="2.4"/>
+<path d="M566.8576004537036 402 L566.8576004537036 410" stroke="#b74513" stroke-width="2"/>
+<path d="M672.2939058082347 402 L672.2939058082347 410" stroke="#b74513" stroke-width="2"/>
+<circle cx="618.0355653586123" cy="406" r="5" fill="#b74513"/>
+<text x="956" y="411" font-size="16" text-anchor="end" fill="#b74513">-0,00018</text>
+<text x="28" y="466" font-size="16" >Без обоих LightGBM</text>
+<path d="M480.1652913868162 449 L638.3578690277926 449" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M480.1652913868162 445 L480.1652913868162 453" stroke="#1459ad" stroke-width="2"/>
+<path d="M638.3578690277926 445 L638.3578690277926 453" stroke="#1459ad" stroke-width="2"/>
+<circle cx="558.1847051399966" cy="449" r="5" fill="#1459ad"/>
+<text x="956" y="454" font-size="16" text-anchor="end" fill="#1459ad">-0,00090</text>
+<path d="M492.70013711049046 471 L644.3975189384187 471" stroke="#b74513" stroke-width="2.4"/>
+<path d="M492.70013711049046 467 L492.70013711049046 475" stroke="#b74513" stroke-width="2"/>
+<path d="M644.3975189384187 467 L644.3975189384187 475" stroke="#b74513" stroke-width="2"/>
+<circle cx="568.1680205835596" cy="471" r="5" fill="#b74513"/>
+<text x="956" y="476" font-size="16" text-anchor="end" fill="#b74513">-0,00078</text>
+<text x="28" y="531" font-size="16" >Один Transformer вместо трёх</text>
+<path d="M559.9073678670741 514 L679.251239620515 514" stroke="#1459ad" stroke-width="2.4"/>
+<path d="M559.9073678670741 510 L559.9073678670741 518" stroke="#1459ad" stroke-width="2"/>
+<path d="M679.251239620515 510 L679.251239620515 518" stroke="#1459ad" stroke-width="2"/>
+<circle cx="619.6229592696795" cy="514" r="5" fill="#1459ad"/>
+<text x="956" y="519" font-size="16" text-anchor="end" fill="#1459ad">-0,00016</text>
+<path d="M551.6930697566515 536 L661.3187546030283 536" stroke="#b74513" stroke-width="2.4"/>
+<path d="M551.6930697566515 532 L551.6930697566515 540" stroke="#b74513" stroke-width="2"/>
+<path d="M661.3187546030283 532 L661.3187546030283 540" stroke="#b74513" stroke-width="2"/>
+<circle cx="606.8730810699024" cy="536" r="5" fill="#b74513"/>
+<text x="956" y="541" font-size="16" text-anchor="end" fill="#b74513">-0,00032</text>
+</g></svg>
